@@ -344,7 +344,7 @@ const Dashboard: React.FC = () => {
                     <div className="bg-slate-800/60 rounded-xl p-3 text-xs text-slate-300 space-y-1.5">
                       <div className="font-semibold text-white mb-1">How to set up (30 seconds):</div>
                       <div className="flex items-start gap-2"><span className="text-emerald-400 font-bold shrink-0">1.</span><span>Install the <span className="text-white font-medium">ntfy</span> app on your phone — iOS or Android, free</span></div>
-                      <div className="flex items-start gap-2"><span className="text-emerald-400 font-bold shrink-0">2.</span><span>Pick any unique topic name below (like <span className="font-mono text-yellow-300">jax-wx-ronald</span>)</span></div>
+                      <div className="flex items-start gap-2"><span className="text-emerald-400 font-bold shrink-0">2.</span><span>Pick any unique topic name below (like <span className="font-mono text-yellow-300">wx-7kq2m9xt4b</span>)</span></div>
                       <div className="flex items-start gap-2"><span className="text-emerald-400 font-bold shrink-0">3.</span><span>Subscribe to that topic in the ntfy app</span></div>
                       <div className="flex items-start gap-2"><span className="text-emerald-400 font-bold shrink-0">4.</span><span>Hit <span className="text-white font-medium">Test & Save</span> — your phone buzzes instantly</span></div>
                     </div>
